@@ -1,0 +1,242 @@
+{
+  "left_ptr": {
+    "xhot": 0,
+    "yhot": 0,
+    "size": 96
+  },
+  "alias": {
+    "xhot": 12,
+    "yhot": 12,
+    "size": 96
+  },
+  "all-scroll": {
+    "xhot": 46,
+    "yhot": 46,
+    "size": 96
+  },
+  "bottom_left_corner": {
+    "xhot": 15,
+    "yhot": 80,
+    "size": 96
+  },
+  "bottom_right_corner": {
+    "xhot": 80,
+    "yhot": 80,
+    "size": 96
+  },
+  "bottom_side": {
+    "xhot": 49,
+    "yhot": 82,
+    "size": 96
+  },
+  "cell": {
+    "xhot": 46,
+    "yhot": 46,
+    "size": 96
+  },
+  "center_ptr": {
+    "xhot": 49,
+    "yhot": 12,
+    "size": 96
+  },
+  "col-resize": {
+    "xhot": 49,
+    "yhot": 46,
+    "size": 96
+  },
+  "color-picker": {
+    "xhot": 10,
+    "yhot": 85,
+    "size": 96
+  },
+  "context-menu": {
+    "xhot": 12,
+    "yhot": 12,
+    "size": 96
+  },
+  "copy": {
+    "xhot": 12,
+    "yhot": 12,
+    "size": 96
+  },
+  "crosshair": {
+    "xhot": 52,
+    "yhot": 52,
+    "size": 96
+  },
+  "default": {
+    "xhot": 12,
+    "yhot": 12,
+    "size": 96
+  },
+  "dnd-move": {
+    "xhot": 48,
+    "yhot": 48,
+    "size": 96
+  },
+  "dnd-no-drop": {
+    "xhot": 46,
+    "yhot": 46,
+    "size": 96
+  },
+  "down-arrow": {
+    "xhot": 49,
+    "yhot": 82,
+    "size": 96
+  },
+  "draft": {
+    "xhot": 10,
+    "yhot": 85,
+    "size": 96
+  },
+  "fleur": {
+    "xhot": 46,
+    "yhot": 46,
+    "size": 96
+  },
+  "help": {
+    "xhot": 12,
+    "yhot": 12,
+    "size": 96
+  },
+  "left-arrow": {
+    "xhot": 13,
+    "yhot": 46,
+    "size": 96
+  },
+  "left_side": {
+    "xhot": 13,
+    "yhot": 46,
+    "size": 96
+  },
+  "no-drop": {
+    "xhot": 12,
+    "yhot": 12,
+    "size": 96
+  },
+  "not-allowed": {
+    "xhot": 48,
+    "yhot": 45,
+    "size": 96
+  },
+  "openhand": {
+    "xhot": 48,
+    "yhot": 48,
+    "size": 96
+  },
+  "pencil": {
+    "xhot": 9,
+    "yhot": 87,
+    "size": 96
+  },
+  "pirate": {
+    "xhot": 45,
+    "yhot": 45,
+    "size": 96
+  },
+  "pointer": {
+    "xhot": 49,
+    "yhot": 12,
+    "size": 96
+  },
+  "progress": {
+    "xhot": 12,
+    "yhot": 12,
+    "size": 96
+  },
+  "right-arrow": {
+    "xhot": 82,
+    "yhot": 46,
+    "size": 96
+  },
+  "right_ptr": {
+    "xhot": 84,
+    "yhot": 12,
+    "size": 96
+  },
+  "right_side": {
+    "xhot": 82,
+    "yhot": 46,
+    "size": 96
+  },
+  "row-resize": {
+    "xhot": 49,
+    "yhot": 46,
+    "size": 96
+  },
+  "size_bdiag": {
+    "xhot": 49,
+    "yhot": 46,
+    "size": 96
+  },
+  "size_fdiag": {
+    "xhot": 49,
+    "yhot": 46,
+    "size": 96
+  },
+  "size_hor": {
+    "xhot": 49,
+    "yhot": 46,
+    "size": 96
+  },
+  "size_ver": {
+    "xhot": 49,
+    "yhot": 46,
+    "size": 96
+  },
+  "text": {
+    "xhot": 49,
+    "yhot": 46,
+    "size": 96
+  },
+  "top_left_corner": {
+    "xhot": 16,
+    "yhot": 13,
+    "size": 96
+  },
+  "top_right_corner": {
+    "xhot": 79,
+    "yhot": 13,
+    "size": 96
+  },
+  "top_side": {
+    "xhot": 49,
+    "yhot": 13,
+    "size": 96
+  },
+  "up-arrow": {
+    "xhot": 46,
+    "yhot": 13,
+    "size": 96
+  },
+  "vertical-text": {
+    "xhot": 49,
+    "yhot": 46,
+    "size": 96
+  },
+  "wait": {
+    "xhot": 48,
+    "yhot": 45,
+    "size": 96
+  },
+  "wayland-cursor": {
+    "xhot": 48,
+    "yhot": 48,
+    "size": 96
+  },
+  "x-cursor": {
+    "xhot": 49,
+    "yhot": 46,
+    "size": 96
+  },
+  "zoom-in": {
+    "xhot": 46,
+    "yhot": 46,
+    "size": 96
+  },
+  "zoom-out": {
+    "xhot": 46,
+    "yhot": 46,
+    "size": 96
+  }
+}
