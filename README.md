@@ -2,6 +2,9 @@
 
 A complete, professional KDE/X11 cursor theme featuring a customized, hand-edited **Spoon** pointer, combined with a lightweight, zero-dependency Python toolchain to easily edit and compile your own custom multi-resolution cursor themes.
 
+> [!IMPORTANT]
+> **Attribution & Credits**: This project is based on and derived from the excellent **[Breeze-Dark cursor theme](https://github.com/dev-breeze-com/Breeze-Dark/tree/master)**. All default templates, sizes, hotspots, and X11 alias symlinks are aligned directly with the original Breeze-Dark specifications to ensure absolute, seamless integration with standard modern desktop configurations.
+
 This theme features full multi-resolution support (`24px`, `32px`, `48px`, `64px`), dynamic mathematical hotspot scaling, and complete replication of over 100+ standard default X11 cursor alias symlinks for flawless compatibility across all games, browsers, and desktop tools.
 
 ---
